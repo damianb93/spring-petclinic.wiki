@@ -10,3 +10,5 @@
 
 ## Example message:
 feat: Add git commit message style cheatsheet
+
+_Based on Udacity Git Commit Message Style Guide ([https://udacity.github.io/git-styleguide/](https://udacity.github.io/git-styleguide/))_
